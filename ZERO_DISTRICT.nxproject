@@ -1,0 +1,18 @@
+{
+  "engine": {
+    "association": "installed",
+    "id": "nexus",
+    "version": "1.10.2"
+  },
+  "name": "ZERO_DISTRICT",
+  "paths": {
+    "assets": "Assets",
+    "config": "Config",
+    "levels": "Levels",
+    "source": "Source"
+  },
+  "projectId": "5bd06dc1-99e6-4818-b5d7-2ffa0a64af89",
+  "projectVersion": "0.1.0",
+  "schemaVersion": 1,
+  "startupLevel": "Levels/Startup.level"
+}
